@@ -8,7 +8,7 @@ description: Filed does not collect, store, or share any personal data.
 
 **Last updated:** 12 December 2026
 
-Filed ("the app", previously called "Save to Gallery") is developed by İltan Caner ("I", "me"). This policy explains what the app does with your information. The short version: **the app does not collect, store, or share any personal data.** Everything stays on your phone.
+Filed ("the app", previously called "Save to Gallery") is made by ica2 ("we", "us"), a small studio run by İltan Caner. This policy explains what the app does with your information. The short version: **the app does not collect, store, or share any personal data.** Everything stays on your phone.
 
 ## What the app does
 
@@ -45,7 +45,7 @@ The files the app saves belong to you. They are stored in your phone's shared st
 
 The app does not share any information with anyone, because it does not collect any.
 
-Google Play, which distributes the app, and Android itself may collect information about your device and how apps perform (for example crash reports, if you have allowed your phone to share usage and diagnostics data). That collection is done by Google under [Google's Privacy Policy](https://policies.google.com/privacy), not by this app. As the developer, I may see aggregated, anonymous statistics from Google Play, such as the number of installs or crashes, which cannot be used to identify you.
+Google Play, which distributes the app, and Android itself may collect information about your device and how apps perform (for example crash reports, if you have allowed your phone to share usage and diagnostics data). That collection is done by Google under [Google's Privacy Policy](https://policies.google.com/privacy), not by this app. As the developer, we may see aggregated, anonymous statistics from Google Play, such as the number of installs or crashes, which cannot be used to identify you.
 
 ## Children
 
@@ -53,7 +53,7 @@ The app is not directed at children, and it does not collect personal data from 
 
 ## Your rights
 
-Because the app does not collect or hold personal data about you, there is no personal data for me to access, correct, export, or delete. Files saved by the app are on your phone and fully under your control.
+Because the app does not collect or hold personal data about you, there is no personal data for us to access, correct, export, or delete. Files saved by the app are on your phone and fully under your control.
 
 ## Changes to this policy
 
